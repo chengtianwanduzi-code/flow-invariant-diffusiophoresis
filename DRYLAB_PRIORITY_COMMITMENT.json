@@ -1,0 +1,70 @@
+{
+  "project": "S3-FLOW-INVARIANT",
+  "status": "seeking_experimental_collaborator",
+  "commitment_type": "local_drylab_archive_sha256_timestamp",
+  "disclosure": "SHA-256 digest commitment of the locked local dry-lab code, simulation outputs, figures, and reports completed on 2026-12-25. Provided for priority verification and collaborator transparency; not a third-party pre-registration of wet-lab results.",
+  "committed_utc": "2026-12-25T16:15:55Z",
+  "bundle_root_sha256": "e04bfaa19731f27c19dcfaa44492deea0bf50ea4571f874b55f85b8d9a9f4302",
+  "locked_artifacts": {
+    "s3_physics_nonlinear.py": {
+      "bytes": 30663,
+      "sha256": "d487c9b074ff73592b21220017ac5e4357323c0f5676ba1c94c9128382448f21"
+    },
+    "s3_solver_2d.py": {
+      "bytes": 38092,
+      "sha256": "242ac06de867e924dbb38ac8073e5523c738ccd0e5caf82c0ae7389743690373"
+    },
+    "s3_noise_mc.py": {
+      "bytes": 25595,
+      "sha256": "832977e9df37290a28fdf482e93bcb35854c49db6cf9000daa63c1495d96631e"
+    },
+    "s3_assertions.py": {
+      "bytes": 16686,
+      "sha256": "bb3357b325dfce90dbe62cb97a1d1c1ab39a4d22192624a2d7fca8ea32427ac0"
+    },
+    "run_s3_drylab_suite.py": {
+      "bytes": 45120,
+      "sha256": "2fead40f1d0e989d5d2cff9cf48eddc460c647725d02be52eccae171d1b816e7"
+    },
+    "plot_s3_figures.py": {
+      "bytes": 15298,
+      "sha256": "5894783f255138398cb8992e12939b7c9b9cd8b95de23623a1a6e54974ff55a2"
+    },
+    "table_2d_flow_invariance.csv": {
+      "bytes": 16674,
+      "sha256": "ff09670cd9cafa217c5c736842ad71586910715fcb3d08aeb00e5c949698b032"
+    },
+    "p0_verification_result.json": {
+      "bytes": 2647,
+      "sha256": "e5dc05558186b0bb07be44ebf523849d35e14f1aeef0dd90d0df3c52db17edec"
+    },
+    "s3_drylab_master.json": {
+      "bytes": 1336076,
+      "sha256": "a85d47c7c79ad7df533dd9a4e4e764fb21b7bcb45f6658da8572b9c0af6d2875"
+    },
+    "fig1_2d_flow_invariance_and_bounds.png": {
+      "bytes": 699608,
+      "sha256": "91406fac4a5cd86be21499b45fcee670b1d1b2f30b4d24d8f96034fdd6855455"
+    },
+    "fig2_nonlinear_gamma_and_noise_mc.png": {
+      "bytes": 679605,
+      "sha256": "76f73c979d44a21e59ac727ddb1252bcf91f22f3065b2793350c66e675730b3c"
+    },
+    "REPORT.md": {
+      "bytes": 24128,
+      "sha256": "9e0c4f69b48f1bce0b7934e79598135bc3f4876f45350dcd38d79e5ac33efd1e"
+    },
+    "GATE1_SCOOP_AUDIT.md": {
+      "bytes": 13936,
+      "sha256": "2aef1b2e7aa1c0342d8cfe9377cd541d2025429b93fa84af36b6e7893b8083ca"
+    },
+    "COLLABORATION_PROTOCOL.md": {
+      "bytes": 5638,
+      "sha256": "c39e16514fb40880e81caf9c62a3d9e1b4450f480f0a49464980fdd3f1824b6d"
+    },
+    "REPRODUCIBILITY.md": {
+      "bytes": 1984,
+      "sha256": "24b949a26577abfd3e6874df127c4dcb9f02b3b5220e0454ee98e7004e4a68b8"
+    }
+  }
+}
