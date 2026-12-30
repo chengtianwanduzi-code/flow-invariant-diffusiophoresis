@@ -5,6 +5,27 @@
 
 ---
 
+## Visual Summary: Flow-Invariant Shield Under Strong Vortex Stirring
+
+**The core physical phenomenon in one animation (zero equations required):**  
+An identical closed-chamber vortex flow ($Pe_s \approx 63$) tears both colloidal clouds into complex spiral filaments—yet **counterintuitively pre-loading fewer colloids on the high-salt side** keeps **100% of spatial pixels (`0 / 12,800` breaches)** strictly above an invisible phase-space shield, whereas conventional uniform loading plunges deeply into the forbidden region.
+
+![Live 2D Vortex Stirring Simulation and Phase-Space Shield](./assets/flow_invariance_vortex_demo.webp)
+
+### How to Read the Simulation in 30 Seconds
+- **Left panels (Top vs. Bottom — identical vortex flow)**: Simulated fluorescence field of colloidal nanoparticles (`dark blue` = low concentration, `bright yellow-green` = high concentration) overlaid with white vortex streamlines and salt iso-contours.
+- **Vivid crimson overlay = forbidden-zone breach alarm ($n < F(c)$)**: Under conventional uniform loading (top), up to `48%` of the chamber lights up in red breach zones as the vortex folds the interface. Under inverse pre-loading (bottom), the particle cloud is equally twisted into spiral filaments, yet **zero pixels ever breach the bound (`V = 0.00%`)**.
+- **Top-right panel (Phase-Space Shield)**: All `12,800` pixels mapped live into the dimensionless `(Salinity, Colloid)` plane. Red dots (uniform control) plunge across the black shield curve into the hatched forbidden region; teal dots (inverse pre-loaded) bounce cleanly off the shield and contract upward regardless of stirring intensity.
+- **Bottom-right panel**: Global violation metric $V(t)$ over time—persistent breach for uniform loading vs. machine-zero ($V_{\max} = 4.6 \times 10^{-16}$) across all `576` conservative solver steps for inverse pre-loading.
+
+### Three-Stage High-Resolution Snapshot Comparison (Dimensionless)
+
+![Three-Stage Vortex Roll-Up and Phase-Space Shield Comparison](./assets/fig_public_flow_invariance_showcase.png)
+
+*(All visual coordinates above are strictly dimensionless and generated directly from our zero-clipping, strictly conservative 2D finite-volume solver; exact experimental operating concentrations and calibration parameters are reserved in our private Experimental Design Dossier for collaborating partners.)*
+
+---
+
 ## Overview
 
 In microfluidic and soft-matter transport, electrolyte gradients drive colloidal diffusiophoresis—yet in realistic devices, solutal buoyancy convection, wall diffusioosmotic slip vortices, and active or unintended stirring routinely distort concentration trajectories and break classical 1D analytical predictions.
@@ -34,7 +55,7 @@ Before seeking experimental collaboration, we completed an audited computational
 
 ## Why Collaborate With Us? (What Is Shared Upon Partnership)
 
-To protect priority prior to joint experimental validation and manuscript submission, this public repository intentionally hosts only the **conceptual overview, collaboration brief, and SHA-256 priority commitment**.
+To protect priority prior to joint experimental validation and manuscript submission, this public repository intentionally hosts only the **conceptual overview, dimensionless flow-simulation showcase, collaboration brief, and SHA-256 priority commitment**.
 
 Upon establishing a research collaboration, our group provides the complete turnkey theoretical and computational package directly to our partner:
 
